@@ -14,7 +14,7 @@ Icon?
 # Ignore everything by default, then re-include only useful safe files
 *
 !/.gitignore
-!/README.git.md
+!/README.md
 !/machine/
 !/process/
 !/filament/
