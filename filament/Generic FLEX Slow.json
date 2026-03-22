@@ -1,0 +1,19 @@
+{
+    "compatible_printers": [
+        "Prusa XL 5T 0.4 nozzle"
+    ],
+    "filament_max_volumetric_speed": [
+        "2"
+    ],
+    "filament_settings_id": [
+        "Generic FLEX Slow"
+    ],
+    "filament_type": [
+        "FLEX"
+    ],
+    "from": "User",
+    "inherits": "Generic TPU @System",
+    "is_custom_defined": "0",
+    "name": "Generic FLEX Slow",
+    "version": "2.3.1.10"
+}

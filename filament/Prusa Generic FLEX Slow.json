@@ -1,0 +1,13 @@
+{
+    "filament_max_volumetric_speed": [
+        "1.5"
+    ],
+    "filament_settings_id": [
+        "Prusa Generic FLEX Slow"
+    ],
+    "from": "User",
+    "inherits": "Prusa Generic FLEX @XL 5T",
+    "is_custom_defined": "0",
+    "name": "Prusa Generic FLEX Slow",
+    "version": "2.3.1.10"
+}

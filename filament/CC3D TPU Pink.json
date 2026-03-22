@@ -1,0 +1,12 @@
+{
+    "default_filament_colour": [
+        "#DFC791"
+    ],
+    "filament_settings_id": [
+        "CC3D TPU Pink"
+    ],
+    "from": "User",
+    "inherits": "CC3D TPU Pink @Bambu Lab A1 mini 0.4 nozzle",
+    "name": "CC3D TPU Pink",
+    "version": "2.3.0.4"
+}

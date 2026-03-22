@@ -1,0 +1,24 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "CC3D TPU @BBL A1M"
+    ],
+    "from": "User",
+    "inherits": "Generic TPU @BBL A1M",
+    "name": "CC3D TPU @BBL A1M",
+    "nozzle_temperature": [
+        "220"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "220"
+    ],
+    "nozzle_temperature_range_high": [
+        "220"
+    ],
+    "nozzle_temperature_range_low": [
+        "195"
+    ],
+    "version": "2.2.0.4"
+}

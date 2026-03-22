@@ -1,0 +1,21 @@
+{
+    "default_filament_colour": [
+        "#FFFFFF"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_max_volumetric_speed": [
+        "2"
+    ],
+    "filament_settings_id": [
+        "Kexcelled TPU Bianco"
+    ],
+    "filament_vendor": [
+        "Kexcelled"
+    ],
+    "from": "User",
+    "inherits": "Anycubic TPU Bianco @Bambu Lab A1 mini 0.4 nozzle",
+    "name": "Kexcelled TPU Bianco",
+    "version": "2.3.0.5"
+}

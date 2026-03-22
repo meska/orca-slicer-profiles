@@ -1,0 +1,32 @@
+{
+    "compatible_printers": [
+        "Prusa XL 5T 0.4 Home"
+    ],
+    "filament_max_volumetric_speed": [
+        "2.2"
+    ],
+    "filament_retraction_length": [
+        "1.0"
+    ],
+    "filament_settings_id": [
+        "Kexcelled TPU64D @Prusa XL 5T 0.4 Home"
+    ],
+    "filament_type": [
+        "FLEX"
+    ],
+    "filament_vendor": [
+        "Kexcelled"
+    ],
+    "filament_notes": "TPU duro Shore 64D. Base Prusa FLEX con temperatura e limite volumetrico conservativi per XL.",
+    "from": "User",
+    "inherits": "Prusa Generic FLEX @XL 5T",
+    "is_custom_defined": "0",
+    "name": "Kexcelled TPU64D @Prusa XL 5T 0.4 Home",
+    "nozzle_temperature": [
+        "235"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "235"
+    ],
+    "version": "2.3.1.10"
+}

@@ -1,0 +1,13 @@
+{
+    "filament_max_volumetric_speed": [
+        "3"
+    ],
+    "filament_settings_id": [
+        "Generic PLA @XL 5T - Slow"
+    ],
+    "from": "User",
+    "inherits": "Prusa Generic PLA @XL 5T",
+    "is_custom_defined": "0",
+    "name": "Generic PLA @XL 5T - Slow",
+    "version": "2.3.1.10"
+}

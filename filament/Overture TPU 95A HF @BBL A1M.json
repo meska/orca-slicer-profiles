@@ -1,0 +1,15 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_max_volumetric_speed": [
+        "3"
+    ],
+    "filament_settings_id": [
+        "Overture TPU 95A HF @BBL A1M"
+    ],
+    "from": "User",
+    "inherits": "Bambu TPU 95A HF @BBL A1M",
+    "name": "Overture TPU 95A HF @BBL A1M",
+    "version": "2.3.0.5"
+}

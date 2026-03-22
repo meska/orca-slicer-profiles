@@ -1,0 +1,18 @@
+{
+    "compatible_printers": [
+        "Prusa XL 5T 0.4 nozzle"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_max_volumetric_speed": [
+        "3"
+    ],
+    "filament_settings_id": [
+        "Generic PETG Slower"
+    ],
+    "from": "User",
+    "inherits": "Generic PETG @System",
+    "name": "Generic PETG Slower",
+    "version": "2.3.1.10"
+}

@@ -1,0 +1,37 @@
+# macOS / editor junk
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*~
+
+# Ignore everything by default, then re-include only useful safe files
+*
+!/.gitignore
+!/README.git.md
+!/machine/
+!/process/
+!/filament/
+!/machine/*.info
+!/process/**
+!/filament/**
+
+# Explicitly ignore machine JSONs because they may contain local hosts/API keys
+machine/*.json
+
+# Within tracked profile trees, ignore obvious junk
+machine/.DS_Store
+process/.DS_Store
+filament/.DS_Store
+machine/**/.DS_Store
+process/**/.DS_Store
+filament/**/.DS_Store
+machine/**/._*
+process/**/._*
+filament/**/._*

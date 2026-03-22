@@ -1,0 +1,18 @@
+{
+    "default_filament_colour": [
+        "#FECC66"
+    ],
+    "filament_cost": [
+        "30"
+    ],
+    "filament_max_volumetric_speed": [
+        "2.6"
+    ],
+    "filament_settings_id": [
+        "Overture TPU Beige"
+    ],
+    "from": "User",
+    "inherits": "Bambu TPU 95A HF @BBL A1M",
+    "name": "Overture TPU Beige",
+    "version": "2.3.0.5"
+}

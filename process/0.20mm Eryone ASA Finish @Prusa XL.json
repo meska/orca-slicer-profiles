@@ -1,0 +1,33 @@
+{
+    "brim_use_efc_outline": "1",
+    "brim_width": "10",
+    "default_acceleration": "800",
+    "draft_shield": "enabled",
+    "enable_support": "1",
+    "from": "User",
+    "inherits": "0.20mm Structural @Prusa XL 5T 0.4",
+    "inner_wall_acceleration": "800",
+    "inner_wall_speed": "40",
+    "internal_solid_infill_speed": "60",
+    "name": "0.20mm Eryone ASA Finish @Prusa XL",
+    "outer_wall_acceleration": "400",
+    "outer_wall_speed": "25",
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "0.20mm Eryone ASA Finish @Prusa XL",
+    "skirt_height": "20",
+    "skirt_loops": "1",
+    "small_perimeter_speed": "25",
+    "sparse_infill_density": "50%",
+    "sparse_infill_pattern": "adaptivecubic",
+    "sparse_infill_speed": "60",
+    "top_surface_acceleration": "400",
+    "top_surface_speed": "30",
+    "travel_speed": "150",
+    "version": "2.3.2.40",
+    "wall_loops": "6"
+}

@@ -1,0 +1,16 @@
+{
+    "filament_settings_id": [
+        "Kexcelled TPU Brown"
+    ],
+    "from": "User",
+    "inherits": "Kexcelled TPU Brown @Bambu Lab A1 mini 0.4 nozzle",
+    "is_custom_defined": "0",
+    "name": "Kexcelled TPU Brown",
+    "supertack_plate_temp": [
+        "30"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "30"
+    ],
+    "version": "2.0.0.54"
+}
